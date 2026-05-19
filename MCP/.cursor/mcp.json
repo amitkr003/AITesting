@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "thetestingacademy": {
+      "command": "c:\\Users\\Amit Kumar Das\\AITesting\\MCP\\.venv\\Scripts\\python.exe",
+      "args": ["thetestingacademy_mcp/server.py"],
+      "cwd": "c:\\Users\\Amit Kumar Das\\AITesting\\MCP"
+    },
+    "playwright": {
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp@latest"]
+    }
+  }
+}

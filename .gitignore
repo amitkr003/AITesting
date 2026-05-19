@@ -1,0 +1,12 @@
+# Ignore everything at repo root except MCP and these files
+/*
+!/.gitignore
+!/README.md
+!/MCP/
+!/MCP/**
+
+# Python (inside MCP)
+MCP/.venv/
+MCP/**/__pycache__/
+MCP/**/*.pyc
+MCP/docs/debug.png
